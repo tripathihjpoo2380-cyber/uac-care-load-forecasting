@@ -1,0 +1,1 @@
+Install the compatible current releases using requirements.txt. For a fully frozen reproducibility environment, run `pip freeze > requirements-lock.txt` after installing on the target machine.
